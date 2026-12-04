@@ -1,0 +1,4 @@
+html, body { margin: 0; padding: 0; background: #05060f; }
+#wrap { width: 1280px; margin: 0 auto; }
+#game { display: block; width: 1280px; height: 480px; background: #05060f; }
+#hint { color: #8fa3c8; font: 12px/1.6 monospace; text-align: center; padding: 6px 0; }
